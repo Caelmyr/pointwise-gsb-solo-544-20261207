@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creep Cushion</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="shell"><p>Materials / Compression</p><h1>Creep Cushion</h1><span>Displacement press and load seats</span></div></header>
+<main class="shell"><section class="station" aria-labelledby="press-title">
+<div class="drawing"><div class="plate-title"><h2 id="press-title">Compression press</h2><span>Plate 04</span></div><canvas id="plate" width="306" height="150" aria-label="Side plate of the displacement press"></canvas><div class="toolbar"><button id="legacy">Old plate</button><button id="frame">Current plate</button></div></div>
+<div class="controls"><h2>Travel and force</h2><div class="toolbar setup"><label>Material <select id="stock"><option value="amber">Amber</option><option value="slate">Slate</option></select></label><button id="mount">Seat fresh</button></div>
+<div class="readings"><span>Travel <output id="travel">1.0000</output> mm</span><span>Jump <output id="jump">6.0000</output> N</span><span>After hold <output id="load">6.0000</output> N</span><span>Internal <output id="internal">0.0000</output> mm</span></div>
+<div id="commands" class="actions"><button data-move="advance">Advance 2 mm</button><button data-move="shim">Shim 1 mm</button><button data-move="hold">Hold one tick</button><button data-move="lift">Lift 1 mm</button></div><p id="press-status" role="status" aria-live="polite"></p><details><summary>Available next strokes</summary><ul id="forecast"></ul></details></div></section>
+<section class="ledger" aria-labelledby="ledger-title"><div class="plate-title"><h2 id="ledger-title">Press log</h2><div class="toolbar"><button id="table">CSV</button><button id="save">Save record</button><label class="file">Open <input id="open" type="file" accept=".json,application/json"></label></div></div>
+<div class="table-wrap"><table><thead><tr><th>Stroke</th><th>Travel (mm)</th><th>Jump (N)</th><th>After hold (N)</th><th>Internal (mm)</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section class="seat" aria-labelledby="seat-title"><div><h2 id="seat-title">Load-seat gauge</h2><p>Read the mounted cushion under a local load.</p></div><div class="toolbar"><select id="pan" aria-label="Load seat"><option value="free">Free seat</option><option value="weight">3 N seat</option><option value="covered">Covered seat</option></select><button id="measure">Read seat gauge</button><output id="receiver" aria-live="polite"></output></div></section>
+</main><script type="module" src="src/ui.mjs"></script></body></html>
