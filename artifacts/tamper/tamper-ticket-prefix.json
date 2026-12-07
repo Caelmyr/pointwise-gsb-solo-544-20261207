@@ -1,0 +1,52 @@
+{
+  "marker": "creep-cushion/ticket-case/1",
+  "kind": "compression-ticket",
+  "material": "amber",
+  "openingCommands": [
+    "hold"
+  ],
+  "commands": [
+    "hold",
+    "advance",
+    "shim"
+  ],
+  "readings": [
+    {
+      "travel": 1,
+      "jump": 6,
+      "memory": 0.4375,
+      "load": 4.6875,
+      "move": "hold"
+    },
+    {
+      "travel": 3,
+      "jump": 16.6875,
+      "memory": 1.55859375,
+      "load": 13.32421875,
+      "move": "advance"
+    },
+    {
+      "travel": 4,
+      "jump": 19.32421875,
+      "memory": 2.626708984375,
+      "load": 16.119873046875,
+      "move": "shim"
+    }
+  ],
+  "plan": {
+    "id": "advance+shim",
+    "sequence": [
+      "advance",
+      "shim"
+    ],
+    "maxBeats": null,
+    "peakLimit": null
+  },
+  "executedPrefix": [
+    "advance",
+    "hold"
+  ],
+  "sealed": true,
+  "sealNote": "Completed goal ticket sealed for independent force seats.",
+  "checksum": "fb33e462"
+}

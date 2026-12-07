@@ -1,0 +1,25 @@
+{
+  "seatId": "free",
+  "label": "Free seat",
+  "zh": "Free 定力座",
+  "localForceN": 0,
+  "fixture": "无砝码 / 自由座",
+  "weights": "S = 0 N（实际无载荷）",
+  "uStart": null,
+  "rulers": [
+    null,
+    null
+  ],
+  "beats": [],
+  "actions": [],
+  "conclusion": {
+    "decision": "MISSING_READ",
+    "decisionZh": "读数不全·不能签座",
+    "signable": false,
+    "signed": false,
+    "reasons": [
+      "两拍未全部真实读到。"
+    ],
+    "exceeded": []
+  }
+}

@@ -1,17 +1,138 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Creep Cushion</title><link rel="stylesheet" href="style.css">
+<title>Creep Cushion · 蠕变压垫压程单与定力座工作台</title><link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="shell"><p>Materials / Compression</p><h1>Creep Cushion</h1><span>Displacement press and load seats</span></div></header>
-<main class="shell"><section class="station" aria-labelledby="press-title">
-<div class="drawing"><div class="plate-title"><h2 id="press-title">Compression press</h2><span>Plate 04</span></div><canvas id="plate" width="306" height="150" aria-label="Side plate of the displacement press"></canvas><div class="toolbar"><button id="legacy">Old plate</button><button id="frame">Current plate</button></div></div>
-<div class="controls"><h2>Travel and force</h2><div class="toolbar setup"><label>Material <select id="stock"><option value="amber">Amber</option><option value="slate">Slate</option></select></label><button id="mount">Seat fresh</button></div>
-<div class="readings"><span>Travel <output id="travel">1.0000</output> mm</span><span>Jump <output id="jump">6.0000</output> N</span><span>After hold <output id="load">6.0000</output> N</span><span>Internal <output id="internal">0.0000</output> mm</span></div>
-<div id="commands" class="actions"><button data-move="advance">Advance 2 mm</button><button data-move="shim">Shim 1 mm</button><button data-move="hold">Hold one tick</button><button data-move="lift">Lift 1 mm</button></div><p id="press-status" role="status" aria-live="polite"></p><details><summary>Available next strokes</summary><ul id="forecast"></ul></details></div></section>
-<section class="ledger" aria-labelledby="ledger-title"><div class="plate-title"><h2 id="ledger-title">Press log</h2><div class="toolbar"><button id="table">CSV</button><button id="save">Save record</button><label class="file">Open <input id="open" type="file" accept=".json,application/json"></label></div></div>
-<div class="table-wrap"><table><thead><tr><th>Stroke</th><th>Travel (mm)</th><th>Jump (N)</th><th>After hold (N)</th><th>Internal (mm)</th></tr></thead><tbody id="rows"></tbody></table></div></section>
-<section class="seat" aria-labelledby="seat-title"><div><h2 id="seat-title">Load-seat gauge</h2><p>Read the mounted cushion under a local load.</p></div><div class="toolbar"><select id="pan" aria-label="Load seat"><option value="free">Free seat</option><option value="weight">3 N seat</option><option value="covered">Covered seat</option></select><button id="measure">Read seat gauge</button><output id="receiver" aria-live="polite"></output></div></section>
-</main><script type="module" src="src/ui.mjs"></script></body></html>
+<header><div class="shell"><p>Materials / Compression / Force Seats · 蠕变压垫</p><h1>Creep Cushion</h1><span>Displacement press, compression tickets and fixed-force load seats · 位移压机 · 压程单 · 定力座</span></div></header>
+<main class="shell">
+
+<!-- ============ 1. Original displacement press (preserved) ============ -->
+<section class="station" aria-labelledby="press-title">
+<div class="drawing"><div class="plate-title"><h2 id="press-title">Compression press / 位移压机</h2><span>Plate 04</span></div><canvas id="plate" width="306" height="150" aria-label="Side plate of the displacement press"></canvas><div class="toolbar"><button id="legacy" type="button">Old plate · 旧 PNG</button><button id="frame" type="button">Current plate · 实拍 PNG</button></div></div>
+<div class="controls"><h2>Travel and force / 行程与力</h2><div class="toolbar setup"><label>Material / 垫料 <select id="stock"><option value="amber">Amber 琥珀</option><option value="slate">Slate 板岩</option></select></label><button id="mount" type="button">Seat fresh · 新垫就位</button></div>
+<div class="readings"><span>Travel / 行程 <output id="travel">1.0000</output> mm</span><span>Jump / 瞬时力 <output id="jump">6.0000</output> N</span><span>After hold / 持一拍末力 <output id="load">6.0000</output> N</span><span>Internal ruler / 内尺 u <output id="internal">0.0000</output> mm</span></div>
+<div id="commands" class="actions"><button data-move="advance" type="button">Advance 2 mm · 增 2</button><button data-move="shim" type="button">Shim 1 mm · 增 1</button><button data-move="hold" type="button">Hold one tick · 持住</button><button data-move="lift" type="button">Lift 1 mm · 减 1</button></div><p id="press-status" role="status" aria-live="polite"></p><details><summary>Available next strokes / 可预测的下一动作</summary><ul id="forecast"></ul></details></div></section>
+
+<!-- ============ 2. Genuine first-hold duel (Amber vs Slate) ============ -->
+<section class="duel panel" aria-labelledby="duel-title">
+  <div class="plate-title"><h2 id="duel-title">First real hold · 分别真实持一拍（同一张旧侧照 e=1、u=0、瞬时总力 6 N）</h2>
+    <div class="toolbar"><button id="duel-amber" type="button">真实持一拍 · Amber</button><button id="duel-slate" type="button">真实持一拍 · Slate</button><button id="duel-all" type="button">两料各持一拍并比较</button></div>
+  </div>
+  <p class="hint">读数全部由压机核心按真实动作重算，不按垫名填值。Amber：K0=3、K1=3 N/mm，α=9/16；Slate：K0=1、K1=5 N/mm，α=3/4；F = K0·e + K1·(e−u)，持拍后 u←αu+(1−α)e。卸荷时允许出现有号（负）力。</p>
+  <div class="table-wrap"><table id="duel-table"><thead><tr><th>Material / 垫料</th><th>动作</th><th>新 e (mm)</th><th>旧 u (mm)</th><th>瞬时力 Jump (N)</th><th>拍后内尺 u (mm)</th><th>末力 After hold (N)</th></tr></thead><tbody id="duel-rows"><tr><td colspan="7" class="muted">尚未真实持拍 — 请在上方压机选料就位后点 Hold，或点本面板按钮（同样调用真实压机台账）。</td></tr></tbody></table></div>
+  <p id="duel-status" class="status-line" role="status" aria-live="polite"></p>
+</section>
+
+<!-- ============ 3. Compression ticket desk / 压程单 ============ -->
+<section class="tickets panel" aria-labelledby="ticket-title">
+  <div class="plate-title"><h2 id="ticket-title">Compression tickets · 压程单（从 Amber 真实持一拍后的共同首档开工）</h2>
+    <div class="toolbar limits">
+      <label>最多追加拍数 <input id="plan-max-beats" type="number" min="1" max="8" step="1" value="5" inputmode="numeric"></label>
+      <label>追加最大瞬时力 ≤ <input id="plan-peak" type="number" min="0" max="100" step="0.0001" value="21" inputmode="decimal"> N</label>
+      <button id="plan-run" type="button">重新列单 / Plan</button>
+      <button id="plan-tight" type="button" class="warn-btn">收紧限额：2 拍 / 18 N</button>
+    </div>
+  </div>
+  <div id="ticket-lock" class="lock-banner" hidden><strong>无合法路线（No legal route under 2 beats / 18 N）。</strong> 保留 Amber 真首档 e=1、u=7/16；禁止开工与签封。</div>
+  <p class="hint">合法追加动作仅限 <b>增 2（advance）、增 1（shim）、持住（hold）、减 1（lift）</b>，每个恰好一拍；全程 1 ≤ e ≤ 5 mm；末态 e = 4 mm 且 u ≥ 2.50 mm。下表只列出「实际工步数」与「全过程最大瞬时力」均未被另一票同时压过的 Pareto 工单。点选一票后开工。</p>
+  <div id="plan-list" class="plan-list" aria-live="polite"></div>
+
+  <div class="ticket-run">
+    <div class="toolbar">
+      <button id="ticket-start" type="button" class="primary-btn" disabled>① 开工 · 从同一份真首开</button>
+      <button id="ticket-step" type="button" class="primary-btn" disabled>② 执行下一追加工步（真实一拍）</button>
+      <button id="ticket-seal" type="button" disabled>③ 签封完成封件</button>
+      <button id="ticket-save" type="button" disabled>保存工单原档 JSON</button>
+      <label class="file">另一手机窄页读回原档 <input id="ticket-open" type="file" accept=".json,application/json"></label>
+    </div>
+    <ol id="ticket-progress" class="progress-track"><li class="muted">尚未选单。</li></ol>
+    <p id="ticket-status" class="status-line" role="status" aria-live="polite"></p>
+  </div>
+  <details class="worklog"><summary>本作业真实动作台账（ticket / seat actions）</summary><ul id="work-log" class="work-log"><li class="muted">暂无追加动作。</li></ul></details>
+</section>
+
+<!-- ============ 4. Press ledger (preserved) ============ -->
+<section class="ledger" aria-labelledby="ledger-title"><div class="plate-title"><h2 id="ledger-title">Press log / 动作台账</h2><div class="toolbar"><button id="table" type="button">CSV</button><button id="save" type="button">Save record · 保存原档</button><label class="file">Open · 读回 <input id="open" type="file" accept=".json,application/json"></label></div></div>
+<div class="table-wrap"><table><thead><tr><th>Stroke / 动作</th><th>Travel e (mm)</th><th>Jump 瞬时 (N)</th><th>After hold 末力 (N)</th><th>Internal u (mm)</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+
+<!-- ============ 5. Fixed-force seat workbench / 定力座 ============ -->
+<section class="seat-desk panel" aria-labelledby="seat-title">
+  <div class="plate-title"><h2 id="seat-title">Fixed-force load seats · 独立定力座（同一两拍短工票的实际完成封件）</h2>
+    <div class="toolbar">
+      <label class="file">载入已签封工单封件 <input id="seat-source" type="file" accept=".json,application/json"></label>
+      <label class="file">窄屏读回座位首拍档 <input id="seat-open" type="file" accept=".json,application/json"></label>
+      <button id="seat-export-all" type="button" disabled>导出三座汇总 JSON</button>
+      <button id="seat-export-csv" type="button" disabled>导出两座尺 CSV</button>
+    </div>
+  </div>
+  <p id="seat-source-info" class="hint">先在上方完成并签封「短工票 advance+shim（两拍）」，保存封件，再用这里载入；三座会各自拿到同一份封件内尺 u。</p>
+  <div class="seat-cards">
+    <article class="seat-card" data-seat="free" aria-labelledby="seat-free-h">
+      <h3 id="seat-free-h">Free · 自由定力座 <span class="seat-s">当地定力 S = 0 N</span></h3>
+      <p class="seat-meta">实际砝码：无载荷；封件起点 u₀ = <output data-role="u0">—</output> mm</p>
+      <div class="beat-grid">
+        <div class="beat"><h4>第一拍</h4><p>力控瞬时 e₀ = <output data-role="b1-instant">—</output> mm</p><p>一拍后内尺 u₁ = <output data-role="b1-u">—</output> mm</p><p class="ruler">实尺读数 r₁ = <output data-role="b1-ruler">—</output> mm</p></div>
+        <div class="beat"><h4>第二拍</h4><p>力控瞬时 e₀ = <output data-role="b2-instant">—</output> mm</p><p>一拍后内尺 u₂ = <output data-role="b2-u">—</output> mm</p><p class="ruler">实尺读数 r₂ = <output data-role="b2-ruler">—</output> mm</p></div>
+      </div>
+      <p data-role="seat-status" class="status-line">未开始。</p>
+      <div class="toolbar seat-actions">
+        <button type="button" data-seat-action="beat">真实执行本拍</button>
+        <button type="button" data-seat-action="save1">保存首拍档</button>
+        <button type="button" data-seat-action="save-final">保存本座终档</button>
+        <button type="button" data-seat-action="export">导出本座记录</button>
+        <button type="button" data-seat-action="sign" class="primary-btn">签座</button>
+      </div>
+    </article>
+
+    <article class="seat-card" data-seat="weight" aria-labelledby="seat-weight-h">
+      <h3 id="seat-weight-h">Weight · 3 N 砝码定力座 <span class="seat-s">当地定力 S = 3 N</span></h3>
+      <p class="seat-meta">实际砝码固定外力（约 0.306 kg）；封件起点 u₀ = <output data-role="u0">—</output> mm</p>
+      <div class="beat-grid">
+        <div class="beat"><h4>第一拍</h4><p>力控瞬时 e₀ = <output data-role="b1-instant">—</output> mm</p><p>一拍后内尺 u₁ = <output data-role="b1-u">—</output> mm</p><p class="ruler">实尺读数 r₁ = <output data-role="b1-ruler">—</output> mm</p></div>
+        <div class="beat"><h4>第二拍</h4><p>力控瞬时 e₀ = <output data-role="b2-instant">—</output> mm</p><p>一拍后内尺 u₂ = <output data-role="b2-u">—</output> mm</p><p class="ruler">实尺读数 r₂ = <output data-role="b2-ruler">—</output> mm</p></div>
+      </div>
+      <p data-role="seat-status" class="status-line">未开始。</p>
+      <div class="toolbar seat-actions">
+        <button type="button" data-seat-action="beat">真实执行本拍</button>
+        <button type="button" data-seat-action="save1">保存首拍档</button>
+        <button type="button" data-seat-action="save-final">保存本座终档</button>
+        <button type="button" data-seat-action="export">导出本座记录</button>
+        <button type="button" data-seat-action="sign" class="primary-btn">签座</button>
+      </div>
+    </article>
+
+    <article class="seat-card covered-card" data-seat="covered" aria-labelledby="seat-covered-h">
+      <h3 id="seat-covered-h">Covered · 罩盖定力座 <span class="seat-s">当地定力 S = 0 N</span></h3>
+      <p class="seat-meta">尺面罩盖；第二拍照做，但实尺被盖住，末读留空待补（不得补数）；封件起点 u₀ = <output data-role="u0">—</output> mm</p>
+      <div class="beat-grid">
+        <div class="beat"><h4>第一拍（可读）</h4><p>力控瞬时 e₀ = <output data-role="b1-instant">—</output> mm</p><p>一拍后内尺 u₁ = <output data-role="b1-u">—</output> mm</p><p class="ruler">实尺读数 r₁ = <output data-role="b1-ruler">—</output> mm</p></div>
+        <div class="beat covered-beat"><h4>第二拍（尺被盖住）</h4><p>力控瞬时 e₀ = <output data-role="b2-instant">—</output> mm</p><p>一拍后内尺 u₂ = <output data-role="b2-u">—</output> mm（内部真算）</p><p class="ruler">末读 r₂ = <output data-role="b2-ruler" class="missing">留空 · 待补</output></p></div>
+      </div>
+      <p data-role="seat-status" class="status-line">未开始。</p>
+      <div class="toolbar seat-actions">
+        <button type="button" data-seat-action="beat">真实执行本拍</button>
+        <button type="button" data-seat-action="save1">保存首拍档</button>
+        <button type="button" data-seat-action="save-final">保存本座终档（罩读留空）</button>
+        <button type="button" data-seat-action="export">导出本座记录</button>
+        <button type="button" data-seat-action="sign" class="primary-btn">签座</button>
+      </div>
+    </article>
+  </div>
+
+  <div class="compare box">
+    <div class="plate-title"><h3>低峰长票 × Free 座第一拍对照（为什么降峰工序可能反而过不了短尺 e ≤ 1.10 mm）</h3>
+      <div class="toolbar"><label class="file">载入低峰长票封件 <input id="compare-source" type="file" accept=".json,application/json"></label><button id="compare-run" type="button">用核心实算对照</button></div>
+    </div>
+    <div id="compare-output" class="compare-output"><p class="muted">载入「低峰长票 advance+hold+shim」的已签封件后，这里用真实局部读数对照短工票封件在 Free 座的第一拍。</p></div>
+  </div>
+
+  <details class="legacy-gauge" open><summary>Original load-seat gauge / 原页定力表（保留，可直接操作）</summary>
+  <div class="seat legacy-seat"><div><h2 id="seat-title-legacy">Load-seat gauge</h2><p>Read the mounted cushion under a local load.</p></div><div class="toolbar"><select id="pan" aria-label="Load seat"><option value="free">Free seat</option><option value="weight">3 N seat</option><option value="covered">Covered seat</option></select><button id="measure" type="button">Read seat gauge</button><output id="receiver" aria-live="polite"></output></div></div>
+  </details>
+</section>
+</main>
+<footer class="site-foot"><div class="shell">Creep Cushion workbench · 静态普通首页 · 由 <code>python3 -m http.server 8000</code> 提供 · 所有读数来自 src/ 真实核心并可 node --test 复验</div></footer>
+<script type="module" src="src/ui.mjs"></script>
+</body></html>

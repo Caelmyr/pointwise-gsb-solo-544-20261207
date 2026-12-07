@@ -1,0 +1,177 @@
+{
+  "start": {
+    "material": "amber",
+    "openingCommands": [
+      "hold"
+    ],
+    "travel": 1,
+    "internal": 0.4375,
+    "exactInternal": "7/16",
+    "firstJumpN": 6,
+    "firstEndLoadN": 4.6875
+  },
+  "rules": {
+    "allowedActions": [
+      {
+        "id": "advance",
+        "deltaMm": 2
+      },
+      {
+        "id": "shim",
+        "deltaMm": 1
+      },
+      {
+        "id": "hold",
+        "deltaMm": 0
+      },
+      {
+        "id": "lift",
+        "deltaMm": -1
+      }
+    ],
+    "travelRangeMm": [
+      1,
+      5
+    ],
+    "goalTravelMm": 4,
+    "minGoalInternalMm": 2.5,
+    "maxAppendedBeatsDefault": 5,
+    "peakLimitDefaultN": 21,
+    "dominance": "A ticket is listed iff no other ticket has both fewer/equal steps and lower/equal whole-process peak with one strict improvement."
+  },
+  "defaultLimits": {
+    "maxBeats": 5,
+    "peakLimit": 21
+  },
+  "defaultPareto": [
+    {
+      "id": "advance+shim",
+      "sequence": [
+        "advance",
+        "shim"
+      ],
+      "steps": 2,
+      "wholeProcessMaxInstantaneousN": 19.324219,
+      "appendedMaxInstantaneousN": 19.324219,
+      "endTravelMm": 4,
+      "endInternalMm": 2.626709,
+      "endLoadN": 16.119873,
+      "jumpsN": [
+        16.6875,
+        19.324219
+      ],
+      "designation": "SHORT_TICKET_EXECUTED"
+    },
+    {
+      "id": "advance+hold+shim",
+      "sequence": [
+        "advance",
+        "hold",
+        "shim"
+      ],
+      "steps": 3,
+      "wholeProcessMaxInstantaneousN": 17.432373,
+      "appendedMaxInstantaneousN": 17.432373,
+      "endTravelMm": 4,
+      "endInternalMm": 2.98143,
+      "endLoadN": 15.05571,
+      "jumpsN": [
+        16.6875,
+        13.324219,
+        17.432373
+      ],
+      "designation": "LOW_PEAK_RELAX_FINAL_TICKET_EXECUTED"
+    },
+    {
+      "id": "advance+hold+hold+shim",
+      "sequence": [
+        "advance",
+        "hold",
+        "hold",
+        "shim"
+      ],
+      "steps": 4,
+      "wholeProcessMaxInstantaneousN": 16.6875,
+      "appendedMaxInstantaneousN": 16.6875,
+      "endTravelMm": 4,
+      "endInternalMm": 3.180961,
+      "endLoadN": 14.457118,
+      "jumpsN": [
+        16.6875,
+        13.324219,
+        11.432373,
+        16.36821
+      ],
+      "designation": "PARETO_LISTED"
+    },
+    {
+      "id": "shim+shim+hold+hold+shim",
+      "sequence": [
+        "shim",
+        "shim",
+        "hold",
+        "hold",
+        "shim"
+      ],
+      "steps": 5,
+      "wholeProcessMaxInstantaneousN": 16.003215,
+      "appendedMaxInstantaneousN": 16.003215,
+      "endTravelMm": 4,
+      "endInternalMm": 3.249397,
+      "endLoadN": 14.251808,
+      "jumpsN": [
+        10.6875,
+        14.636719,
+        12.170654,
+        10.783493,
+        16.003215
+      ],
+      "designation": "PARETO_LISTED"
+    }
+  ],
+  "allLegalRouteCount": 116,
+  "tightLimits": {
+    "maxBeats": 2,
+    "peakLimit": 18
+  },
+  "tightFeasible": false,
+  "tightFrontier": [],
+  "tightDecision": "No legal route at 2 beats / 18 N: keep the Amber first gear and forbid start and seal.",
+  "executed": {
+    "short": {
+      "id": "advance+shim",
+      "commands": [
+        "hold",
+        "advance",
+        "shim"
+      ],
+      "page1Archive": "archives/ticket-short-page1.json",
+      "sealedArchive": "archives/ticket-short-sealed.json",
+      "observedFinalRow": [
+        "shim",
+        "4.0000",
+        "19.3242",
+        "16.1199",
+        "2.6267"
+      ]
+    },
+    "lowPeak": {
+      "id": "advance+hold+shim",
+      "commands": [
+        "hold",
+        "advance",
+        "hold",
+        "shim"
+      ],
+      "page1Archive": "archives/ticket-lowpeak-page1.json",
+      "sealedArchive": "archives/ticket-lowpeak-sealed.json",
+      "observedFinalRow": [
+        "shim",
+        "4.0000",
+        "17.4324",
+        "15.0557",
+        "2.9814"
+      ]
+    }
+  }
+}

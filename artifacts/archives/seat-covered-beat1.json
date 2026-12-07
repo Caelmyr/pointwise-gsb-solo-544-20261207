@@ -1,0 +1,44 @@
+{
+  "marker": "creep-cushion/seat/1",
+  "kind": "force-seat",
+  "seatId": "covered",
+  "S": 0,
+  "uStart": 2.626708984375,
+  "source": {
+    "marker": "creep-cushion/ticket-case/1",
+    "material": "amber",
+    "checksum": "78c738ce",
+    "ticketId": "advance+shim"
+  },
+  "beats": [
+    {
+      "seatId": "covered",
+      "count": 1,
+      "S": 0,
+      "uBefore": 2.626708984375,
+      "eInstant": 1.3133544921875,
+      "uAfter": 1.97003173828125,
+      "eReal": 0.985015869140625,
+      "covered": false,
+      "reading": 0.985015869140625
+    }
+  ],
+  "actions": [
+    {
+      "seq": 1,
+      "kind": "seat-hold-one-beat",
+      "count": 1,
+      "seat": "covered",
+      "S": 0,
+      "action": "hold one tick / 持住一拍",
+      "uBefore": 2.626708984375,
+      "eInstant": 1.3133544921875,
+      "uAfter": 1.97003173828125,
+      "eReal": 0.985015869140625,
+      "ruler": 0.985015869140625,
+      "covered": false
+    }
+  ],
+  "status": "beat1-saved",
+  "checksum": "ebb170c3"
+}

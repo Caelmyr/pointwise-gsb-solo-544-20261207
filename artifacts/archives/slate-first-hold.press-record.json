@@ -1,0 +1,14 @@
+{
+  "marker": "creep-cushion/press/1",
+  "material": "slate",
+  "readings": [
+    {
+      "travel": 1,
+      "jump": 6,
+      "memory": 0.25,
+      "load": 4.75,
+      "move": "hold"
+    }
+  ],
+  "checksum": "e0f7744c"
+}

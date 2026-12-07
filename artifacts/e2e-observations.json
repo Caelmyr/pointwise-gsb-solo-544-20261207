@@ -1,0 +1,170 @@
+{
+  "pages": {},
+  "downloads": [
+    {
+      "suggested": "press-record.json",
+      "saved": "/workspace/artifacts/archives/amber-first-hold.press-record.json"
+    },
+    {
+      "suggested": "cushion-old.png",
+      "saved": "/workspace/artifacts/archives/cushion-old.png"
+    },
+    {
+      "suggested": "press-record.json",
+      "saved": "/workspace/artifacts/archives/slate-first-hold.press-record.json"
+    },
+    {
+      "suggested": "ticket-advance-shim-step1.json",
+      "saved": "/workspace/artifacts/archives/ticket-short-page1.json"
+    },
+    {
+      "suggested": "ticket-advance-hold-shim-step1.json",
+      "saved": "/workspace/artifacts/archives/ticket-lowpeak-page1.json"
+    },
+    {
+      "suggested": "ticket-advance-shim-sealed.json",
+      "saved": "/workspace/artifacts/archives/ticket-short-sealed.json"
+    },
+    {
+      "suggested": "ticket-advance-hold-shim-sealed.json",
+      "saved": "/workspace/artifacts/archives/ticket-lowpeak-sealed.json"
+    },
+    {
+      "suggested": "seat-free-beat1.json",
+      "saved": "/workspace/artifacts/archives/seat-free-beat1.json"
+    },
+    {
+      "suggested": "seat-weight-beat1.json",
+      "saved": "/workspace/artifacts/archives/seat-weight-beat1.json"
+    },
+    {
+      "suggested": "seat-covered-beat1.json",
+      "saved": "/workspace/artifacts/archives/seat-covered-beat1.json"
+    },
+    {
+      "suggested": "seat-free-final.json",
+      "saved": "/workspace/artifacts/archives/seat-free-final.json"
+    },
+    {
+      "suggested": "seat-free-export.json",
+      "saved": "/workspace/artifacts/archives/seat-free-export.json"
+    },
+    {
+      "suggested": "seat-weight-final.json",
+      "saved": "/workspace/artifacts/archives/seat-weight-final.json"
+    },
+    {
+      "suggested": "seat-weight-export.json",
+      "saved": "/workspace/artifacts/archives/seat-weight-export.json"
+    },
+    {
+      "suggested": "seat-covered-final.json",
+      "saved": "/workspace/artifacts/archives/seat-covered-final.json"
+    },
+    {
+      "suggested": "seat-covered-export.json",
+      "saved": "/workspace/artifacts/archives/seat-covered-export.json"
+    },
+    {
+      "suggested": "seat-bundle.json",
+      "saved": "/workspace/artifacts/archives/seat-bundle.json"
+    },
+    {
+      "suggested": "seat-records.csv",
+      "saved": "/workspace/artifacts/archives/seat-records.csv"
+    }
+  ],
+  "amber_hold_row": [
+    "hold",
+    "1.0000",
+    "6.0000",
+    "4.6875",
+    "0.4375"
+  ],
+  "slate_hold_row": [
+    "hold",
+    "1.0000",
+    "6.0000",
+    "4.7500",
+    "0.2500"
+  ],
+  "duel_status": "共同起点 e=1、u=0、瞬时总力均为 6.0000 N。真持一拍后：Amber 真后力 4.6875 N、内尺 0.4375 mm；Slate 真后力 4.7500 N、内尺 0.2500 mm。读数来自各自真实动作，不以垫名代替。",
+  "short_p1_progress": "真首开 hold @e=1（u=7/16=0.4375）\n1. 增 2 mm（advance） ✓ · jump 16.688\n2. 增 1 mm（shim） ← 下一步 · jump 19.324",
+  "tight": {
+    "cards": 0,
+    "lock_visible": true,
+    "start_disabled": true,
+    "seal_disabled": true,
+    "status": "当前限额无合法路线，已保首档并锁定开工/签封。"
+  },
+  "low_p1_progress": "真首开 hold @e=1（u=7/16=0.4375）\n1. 增 2 mm（advance） ✓ · jump 16.688\n2. 持住一拍（hold） ← 下一步 · jump 13.324\n3. 增 1 mm（shim） · jump 17.432",
+  "short_readback_status": "窄屏原样读回 ticket-short-page1.json：工单 advance+shim，已执行 1/2 拍，下一步 shim（增 1 mm）。",
+  "short_final_rows": [
+    "shim",
+    "4.0000",
+    "19.3242",
+    "16.1199",
+    "2.6267"
+  ],
+  "low_readback_status": "窄屏原样读回 ticket-lowpeak-page1.json：工单 advance+hold+shim，已执行 1/3 拍，下一步 hold（持住一拍）。",
+  "low_final_rows": [
+    "shim",
+    "4.0000",
+    "17.4324",
+    "15.0557",
+    "2.9814"
+  ],
+  "seat_source_info": "已从 ticket-short-sealed.json 载入同一签封短工票封件（advance+shim，checksum 78c738ce…）：三座各自独立，起点内尺 u₀=2.6267 mm（精确 2.626708984375）。",
+  "seat_beat1_p2": {
+    "free": {
+      "instant": "1.3134",
+      "u": "1.9700",
+      "ruler": "0.9850",
+      "status": "第一拍已真实读取：r₁=0.9850 mm（实 e=0.9850；瞬时 e₀=1.3134，u₁=1.9700）。请保存首拍档并到另一窄屏读回做第二拍。"
+    },
+    "weight": {
+      "instant": "1.8134",
+      "u": "2.2200",
+      "ruler": "1.6100",
+      "status": "第一拍已真实读取：r₁=1.6100 mm（实 e=1.6100；瞬时 e₀=1.8134，u₁=2.2200）。请保存首拍档并到另一窄屏读回做第二拍。"
+    },
+    "covered": {
+      "instant": "1.3134",
+      "u": "1.9700",
+      "ruler": "0.9850",
+      "status": "第一拍已真实读取：r₁=0.9850 mm（实 e=0.9850；瞬时 e₀=1.3134，u₁=1.9700）。请保存首拍档并到另一窄屏读回做第二拍。"
+    }
+  },
+  "seat_readback_p3": {
+    "free": "0.9850",
+    "weight": "1.6100",
+    "covered": "0.9850"
+  },
+  "seat_beat2_p3": {
+    "free": {
+      "instant": "0.9850",
+      "u": "1.4775",
+      "ruler": "0.7388",
+      "status": "两拍完成 → 接台结论：两尺合格·签座通过（SIGNED）。两拍实尺 0.9850 / 0.7388 mm，均 ≤ 1.10 mm，准予签座。",
+      "after_sign": "已签座：两拍实尺 0.9850 / 0.7388 mm，均 ≤ 1.10 mm，准予签座。",
+      "card_class": "seat-card signed"
+    },
+    "weight": {
+      "instant": "1.6100",
+      "u": "1.9150",
+      "ruler": "1.4575",
+      "status": "两拍完成 → 接台结论：短尺超限·拒签（实 e > 1.10 mm）（REJECTED_OVER_SHORT_RULER）。实尺 1.6100、1.4575 mm 超过短尺上限 1.10 mm。",
+      "after_sign": "两拍完成 → 接台结论：短尺超限·拒签（实 e > 1.10 mm）（REJECTED_OVER_SHORT_RULER）。实尺 1.6100、1.4575 mm 超过短尺上限 1.10 mm。",
+      "card_class": "seat-card rejected"
+    },
+    "covered": {
+      "instant": "0.9850",
+      "u": "1.4775",
+      "ruler": "留空 · 待补",
+      "status": "两拍完成 → 接台结论：罩读缺测·待补（Covered 第二拍已做，末读留空）（PENDING_COVERED）。Covered 第二拍已真实执行，但实尺被罩盖，末读留空待补；补读必须来自真实开盖测量，不得补数。",
+      "after_sign": "两拍完成 → 接台结论：罩读缺测·待补（Covered 第二拍已做，末读留空）（PENDING_COVERED）。Covered 第二拍已真实执行，但实尺被罩盖，末读留空待补；补读必须来自真实开盖测量，不得补数。",
+      "card_class": "seat-card covered-card pending"
+    }
+  },
+  "comparison_text": "同一 Free 定力座（S=0）第一拍，严格按 e=(S+3u)/6 与 u_next=S/3+(3/4)(u−S/3) 实算；短尺上限 1.10 mm。 封件来源：ticket-lowpeak-sealed.json。\n\n封件（工单）\t封件末内尺 u₀\t力控瞬时 e\t一拍后 u₁\t拍后实尺 e₁\n短工票 advance+shim（两拍，峰 19.3242 N）\t2.6267\t1.3134\t1.9700\t0.9850 ≤1.10 通过\n低峰长票 advance+hold+shim（三拍，峰 17.4324 N）\t2.9814\t1.4907\t2.2361\t1.1180 >1.10 不过短尺\n\n结论：低峰长票靠在末步前插入一个持住松弛拍把压机峰值从 19.3242 降到 17.4324 N，但该松弛拍让内尺 u 继续向 e=3 蠕变（封件 u 从 2.6267 升到 2.9814 mm）；到 Free 座第一拍后实尺 e₁=0.375·u₀≈1.1180 mm，反而越过 1.10 mm 短尺（短工票同拍仅 0.9850 mm）。降峰工序可能以更高的残留内尺为代价，因此反而过不了短尺。"
+}

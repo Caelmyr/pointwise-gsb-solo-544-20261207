@@ -1,0 +1,364 @@
+{
+  "generatedAt": "2026-12-06T19:02:04.124Z",
+  "server": "python3 -m http.server 8000 (serving /workspace at http://127.0.0.1:8000/)",
+  "tests": "node --test -> 48/48 pass (30 baseline + 18 workflow)",
+  "archiveVerification": [
+    {
+      "file": "amber-first-hold.press-record.json",
+      "kind": "press",
+      "ok": true,
+      "detail": "material=amber readings=1"
+    },
+    {
+      "file": "seat-bundle.json",
+      "kind": "bundle",
+      "ok": true,
+      "detail": "bundle JSON (export report)"
+    },
+    {
+      "file": "seat-covered-beat1.json",
+      "kind": "seat",
+      "ok": true,
+      "detail": "seat=covered beats=1 conclusion=MISSING_READ"
+    },
+    {
+      "file": "seat-covered-export.json",
+      "kind": "other",
+      "ok": true,
+      "detail": "json"
+    },
+    {
+      "file": "seat-covered-final.json",
+      "kind": "seat",
+      "ok": true,
+      "detail": "seat=covered beats=2 conclusion=PENDING_COVERED"
+    },
+    {
+      "file": "seat-free-beat1.json",
+      "kind": "seat",
+      "ok": true,
+      "detail": "seat=free beats=1 conclusion=MISSING_READ"
+    },
+    {
+      "file": "seat-free-export.json",
+      "kind": "other",
+      "ok": true,
+      "detail": "json"
+    },
+    {
+      "file": "seat-free-final.json",
+      "kind": "seat",
+      "ok": true,
+      "detail": "seat=free beats=2 conclusion=SIGNED"
+    },
+    {
+      "file": "seat-weight-beat1.json",
+      "kind": "seat",
+      "ok": true,
+      "detail": "seat=weight beats=1 conclusion=MISSING_READ"
+    },
+    {
+      "file": "seat-weight-export.json",
+      "kind": "other",
+      "ok": true,
+      "detail": "json"
+    },
+    {
+      "file": "seat-weight-final.json",
+      "kind": "seat",
+      "ok": true,
+      "detail": "seat=weight beats=2 conclusion=REJECTED_OVER_SHORT_RULER"
+    },
+    {
+      "file": "slate-first-hold.press-record.json",
+      "kind": "press",
+      "ok": true,
+      "detail": "material=slate readings=1"
+    },
+    {
+      "file": "ticket-lowpeak-page1.json",
+      "kind": "ticket",
+      "ok": true,
+      "detail": "ticket=advance+hold+shim prefix=1/3 sealed=false"
+    },
+    {
+      "file": "ticket-lowpeak-sealed.json",
+      "kind": "ticket",
+      "ok": true,
+      "detail": "ticket=advance+hold+shim prefix=3/3 sealed=true"
+    },
+    {
+      "file": "ticket-short-page1.json",
+      "kind": "ticket",
+      "ok": true,
+      "detail": "ticket=advance+shim prefix=1/2 sealed=false"
+    },
+    {
+      "file": "ticket-short-sealed.json",
+      "kind": "ticket",
+      "ok": true,
+      "detail": "ticket=advance+shim prefix=2/2 sealed=true"
+    },
+    {
+      "file": "archives/seat-bundle.json",
+      "kind": "bundle-crosscheck",
+      "ok": true,
+      "detail": "browser bundle rulers/conclusions match canonical core bundle"
+    }
+  ],
+  "allArchivesVerified": true,
+  "browserBundleMatchesCore": true,
+  "tamperAllRejected": true,
+  "files": [
+    {
+      "path": "artifacts/RUN-REPORT.md",
+      "bytes": 13323,
+      "sha256": "6cf84d162fac63e23fee5c901a7fba0b08c6111056c840b270501c1e50775b56"
+    },
+    {
+      "path": "artifacts/archives/amber-first-hold.press-record.json",
+      "bytes": 224,
+      "sha256": "3a3321a531ae27db9b31a732cbb93bcbb97592d6798bb2eea2ffea7642430987"
+    },
+    {
+      "path": "artifacts/archives/cushion-old.png",
+      "bytes": 2089,
+      "sha256": "4b848a7732b5bb795197ff1e113bc7ea994677938bbe9f4ad68ff38ff048b66b"
+    },
+    {
+      "path": "artifacts/archives/seat-bundle.json",
+      "bytes": 6949,
+      "sha256": "52dbe9816a455b8288c31a0808a1ad53c66eda3cabcc45da41c2dce6689046c5"
+    },
+    {
+      "path": "artifacts/archives/seat-covered-beat1.json",
+      "bytes": 990,
+      "sha256": "ea56d869e88380800149185af0994fdb123d77ada8cb7fe3ef35647c6b1af389"
+    },
+    {
+      "path": "artifacts/archives/seat-covered-export.json",
+      "bytes": 492,
+      "sha256": "73dd55dc6336a5681061cd343646dd851103e5863dcd4a8a75edbf7606bd9a9f"
+    },
+    {
+      "path": "artifacts/archives/seat-covered-final.json",
+      "bytes": 1603,
+      "sha256": "8f04d42ff9ecf25957cba8bac4510c79f4856e3648312ce897f060409f34a309"
+    },
+    {
+      "path": "artifacts/archives/seat-free-beat1.json",
+      "bytes": 981,
+      "sha256": "5f44b27598f0018c7cecd82f89ccc4c7ec512fc924fe5b05ff3ebde9e6fa1afe"
+    },
+    {
+      "path": "artifacts/archives/seat-free-export.json",
+      "bytes": 1826,
+      "sha256": "bfa2b5399bc0fa398a70d489ea0cfd021d1ddcd46f1000a461539b856420893f"
+    },
+    {
+      "path": "artifacts/archives/seat-free-final.json",
+      "bytes": 1618,
+      "sha256": "3e276bd16b0804219a87363f466ef7b0926d8c8d56bbedbd46378d258bcc617e"
+    },
+    {
+      "path": "artifacts/archives/seat-records.csv",
+      "bytes": 1593,
+      "sha256": "86e545985feb21ca31a07a2d03b61db29aa752d1904ba1f565bdd51c98587e91"
+    },
+    {
+      "path": "artifacts/archives/seat-weight-beat1.json",
+      "bytes": 987,
+      "sha256": "fde4f68abc48b009afa4e97c6d7957726201e7e9b5fab651c14cb021c62ac242"
+    },
+    {
+      "path": "artifacts/archives/seat-weight-export.json",
+      "bytes": 492,
+      "sha256": "73dd55dc6336a5681061cd343646dd851103e5863dcd4a8a75edbf7606bd9a9f"
+    },
+    {
+      "path": "artifacts/archives/seat-weight-final.json",
+      "bytes": 1628,
+      "sha256": "d9ebee224ba7822d99aec312833f302020fe871534247b201aab44cc8dcc15d0"
+    },
+    {
+      "path": "artifacts/archives/slate-first-hold.press-record.json",
+      "bytes": 220,
+      "sha256": "4d0a518e8cb97d6217c37f84a581c6de005ec9e6d4121f257cce2c2b4a5b4b13"
+    },
+    {
+      "path": "artifacts/archives/ticket-lowpeak-page1.json",
+      "bytes": 756,
+      "sha256": "b4ac8cd16868dc7df93ed5f3ab301e44fbf9d355342eaaf1b62dff02a2b93c58"
+    },
+    {
+      "path": "artifacts/archives/ticket-lowpeak-sealed.json",
+      "bytes": 1122,
+      "sha256": "fe0141103a07d27b571416add6de65922eef33a1932ed794b0c39b63338af89f"
+    },
+    {
+      "path": "artifacts/archives/ticket-short-page1.json",
+      "bytes": 737,
+      "sha256": "21d703ac6d7248765fcdfe8b9fcf0cb1d5aea40cd3f9be3e8a4e74d941ade28d"
+    },
+    {
+      "path": "artifacts/archives/ticket-short-sealed.json",
+      "bytes": 925,
+      "sha256": "87b18e6cef3c6464fb6bf92bf8f4f53bafbd7ca3e1a2625aae949da76650deaa"
+    },
+    {
+      "path": "artifacts/compression-tickets.json",
+      "bytes": 3814,
+      "sha256": "fd8346ff565ea6d15bf94ebbbac4ecba1a7df3f3b672261a442495c6bfe57527"
+    },
+    {
+      "path": "artifacts/e2e-observations.json",
+      "bytes": 7554,
+      "sha256": "5f7e6f515f85dbbcf531beee0bd20b3520e418818813901eaa678b661ca7193c"
+    },
+    {
+      "path": "artifacts/first-hold-comparison.json",
+      "bytes": 1062,
+      "sha256": "8cdcc5dab704391cd6c638e59b5ae863150131f739061d2c8c52c56bae8b2a0f"
+    },
+    {
+      "path": "artifacts/screenshots/01-first-hold-duel.png",
+      "bytes": 270490,
+      "sha256": "997de2a6daae8a32a965e2d73d037913c750c82b0e3131e25836dc70d75198eb"
+    },
+    {
+      "path": "artifacts/screenshots/02-short-page1-one-step.png",
+      "bytes": 293914,
+      "sha256": "ec47cf4c27a81664a80d9c8be76e61da022df454e0deda0cc9c1ee642e7279da"
+    },
+    {
+      "path": "artifacts/screenshots/03-lowpeak-page1-one-step.png",
+      "bytes": 276612,
+      "sha256": "f3690918dfe4a74140f484323b6c3ab7c4149a0ed4afbed19463df4f59140d7b"
+    },
+    {
+      "path": "artifacts/screenshots/04-tight-2-18-locked.png",
+      "bytes": 216517,
+      "sha256": "a798aeb141013a48f53621762eb6f876b2f2196535c66bd5883e7d6b2ee31dee"
+    },
+    {
+      "path": "artifacts/screenshots/05-short-narrow-sealed.png",
+      "bytes": 266297,
+      "sha256": "2a445b5cbc681a4bcc269e9cb7ba15a1e97368ba11b9fd24ce6e92f87f4bcb85"
+    },
+    {
+      "path": "artifacts/screenshots/06-three-seats-beat1-saved.png",
+      "bytes": 303229,
+      "sha256": "0a914d434e3e9ffb41184e0b32528fc9c616c757425dab39d3a8dca238042f78"
+    },
+    {
+      "path": "artifacts/screenshots/07-free-comparison-lowpeak.png",
+      "bytes": 300991,
+      "sha256": "dd3d2e7aeeb718d7d01346bc7be149bfcb7e076d06e54bcc6c54337ea6f37917"
+    },
+    {
+      "path": "artifacts/screenshots/08-seats-final-narrow.png",
+      "bytes": 298604,
+      "sha256": "80a5250e59b59c5ce3e09ab2b7f1440abd9c3c09e6064d675f9d470ac482e752"
+    },
+    {
+      "path": "artifacts/screenshots/final-desktop-seats-beat1.png",
+      "bytes": 107875,
+      "sha256": "e129d2ee699dd455206d015b79d29dd51333266dd5ce752c725a02534303cc47"
+    },
+    {
+      "path": "artifacts/screenshots/final-desktop-seats.png",
+      "bytes": 77541,
+      "sha256": "c197efb47de64b2b2a5bcfd86307e2d580a5fcb3e811192ed58d809252a69a2d"
+    },
+    {
+      "path": "artifacts/screenshots/final-desktop-tickets.png",
+      "bytes": 96344,
+      "sha256": "8ae43005c4f8acf2ac45cd6937a29427c5f99d812ffe0da0edd12b24b0776802"
+    },
+    {
+      "path": "artifacts/screenshots/plate-amber-after-hold.png",
+      "bytes": 4049,
+      "sha256": "d8b88a218f14d868bae0be5d109c9b8a776c4a033fa84a0f3fdd542730fb5b78"
+    },
+    {
+      "path": "artifacts/screenshots/plate-slate-after-hold.png",
+      "bytes": 4049,
+      "sha256": "d8b88a218f14d868bae0be5d109c9b8a776c4a033fa84a0f3fdd542730fb5b78"
+    },
+    {
+      "path": "artifacts/screenshots/tamper-tamper-covered-fill.png",
+      "bytes": 6827,
+      "sha256": "ac3e5d2f54fe2a5bb6a2139a874f5d38075f3a50ef6493ae32f5bbaf86f9721f"
+    },
+    {
+      "path": "artifacts/screenshots/tamper-tamper-seat-name-field.png",
+      "bytes": 6644,
+      "sha256": "032a00fa7aeedb139e048486f7f15f75bd90f203d20c417e71a06527532c8f78"
+    },
+    {
+      "path": "artifacts/screenshots/tamper-tamper-seat-reading.png",
+      "bytes": 5376,
+      "sha256": "ad721aa6714709f985417db7773105f80a0c80d467f99e9ebf0f75d2d696f47f"
+    },
+    {
+      "path": "artifacts/screenshots/tamper-tamper-seat-rename.png",
+      "bytes": 5264,
+      "sha256": "774b32b81606c74c72afb572057858efbf14f225f7f57d2be50f5b2b8c8caffa"
+    },
+    {
+      "path": "artifacts/screenshots/tamper-tamper-ticket-jump.png",
+      "bytes": 5231,
+      "sha256": "3fd46c87220b8c41208ea78b965d6530cf7119b000e79e16e132dfa1a4fe2656"
+    },
+    {
+      "path": "artifacts/screenshots/tamper-tamper-ticket-prefix.png",
+      "bytes": 5634,
+      "sha256": "42ca82fbde0eb7fefc4e514d0e336316fabcbcda98fe42540a9062f0ad539146"
+    },
+    {
+      "path": "artifacts/seat-exports.json",
+      "bytes": 5382,
+      "sha256": "0b8a24f9c35cc2ac1979fea60407a059bf3a0e16a9a977aed2dc9b82240f25e9"
+    },
+    {
+      "path": "artifacts/tamper/tamper-covered-fill.json",
+      "bytes": 1617,
+      "sha256": "113c97df80af25b500e299f1ab62175aa0d3ceab42857f9f1ff331414c653227"
+    },
+    {
+      "path": "artifacts/tamper/tamper-seat-name-field.json",
+      "bytes": 1648,
+      "sha256": "a439c71ed5243eba91e91643ad59b5d9fb89e384c4ec918c53f6d481c2a75822"
+    },
+    {
+      "path": "artifacts/tamper/tamper-seat-reading.json",
+      "bytes": 955,
+      "sha256": "222ce311b319982665ebf30aa7601a0f06926759ea253f4e0a6e26707462b233"
+    },
+    {
+      "path": "artifacts/tamper/tamper-seat-rename.json",
+      "bytes": 1620,
+      "sha256": "0878ef5233ca60af980e47214417638d286adeca7e5b0a071af7b734d033461b"
+    },
+    {
+      "path": "artifacts/tamper/tamper-ticket-jump.json",
+      "bytes": 916,
+      "sha256": "52b8d09720824cdb1b217d0e70d50eb30fbc1aa02ed7f9b3a154370f29849d09"
+    },
+    {
+      "path": "artifacts/tamper/tamper-ticket-prefix.json",
+      "bytes": 925,
+      "sha256": "8a01fd8dbba5fb39b36dbd7b876bea397e1066eba57a727022b57ac76588ff5b"
+    },
+    {
+      "path": "artifacts/tamper/ui-tamper-results.json",
+      "bytes": 1983,
+      "sha256": "e7cd4bc80cfac3dd2a1b7572b1431dc7b3c08217e5516beb3606bce5237a2094"
+    },
+    {
+      "path": "artifacts/tamper-rejections.json",
+      "bytes": 1741,
+      "sha256": "5777491e8eb49c80faa5d354688979e12a4aea43ba8ab2b87eea3e0284239c70"
+    }
+  ]
+}

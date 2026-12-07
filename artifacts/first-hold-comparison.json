@@ -1,0 +1,53 @@
+{
+  "sharedSeed": {
+    "travel": 1,
+    "internal": 0,
+    "instantaneousTotalForceN": 6,
+    "oldPlate": "cushion-old.png (Plate 04, identical for both materials)"
+  },
+  "amber": {
+    "constants": {
+      "K0": 3,
+      "K1": 3,
+      "alpha": 0.5625
+    },
+    "action": "hold one real beat",
+    "record": {
+      "travel": 1,
+      "jump": 6,
+      "memory": 0.4375,
+      "load": 4.6875,
+      "move": "hold"
+    },
+    "afterHoldForceN": 4.6875,
+    "internalMm": 0.4375,
+    "exact": {
+      "jump": "6",
+      "u": "7/16",
+      "load": "75/16"
+    }
+  },
+  "slate": {
+    "constants": {
+      "K0": 1,
+      "K1": 5,
+      "alpha": 0.75
+    },
+    "action": "hold one real beat",
+    "record": {
+      "travel": 1,
+      "jump": 6,
+      "memory": 0.25,
+      "load": 4.75,
+      "move": "hold"
+    },
+    "afterHoldForceN": 4.75,
+    "internalMm": 0.25,
+    "exact": {
+      "jump": "6",
+      "u": "1/4",
+      "load": "19/4"
+    }
+  },
+  "note": "Values produced by src/press.mjs through real write() runs; pad names are never used as readings."
+}

@@ -1,0 +1,47 @@
+{
+  "rule": "Checksum is recomputed by the attacker; semantic replay/canonical rules must still reject.",
+  "cases": [
+    {
+      "attack": "rename seat identity free -> weight (S kept 0)",
+      "target": "seat-free-final.json",
+      "rehashedChecksum": "ddefd478",
+      "rejected": true,
+      "error": "Seat force does not match the fixed local fixture (seat rename rejected)"
+    },
+    {
+      "attack": "add renamed seat label field and rehash",
+      "target": "seat-free-final.json",
+      "rehashedChecksum": "9f0e2c1d",
+      "rejected": true,
+      "error": "Seat archive carries an unknown field \"seatName\": changing or renaming the seat is rejected"
+    },
+    {
+      "attack": "forge a locally read ruler and rehash",
+      "target": "seat-free-beat1.json",
+      "rehashedChecksum": "15360893",
+      "rejected": true,
+      "error": "Seat reading disagrees with the real force-control beat (eReal)"
+    },
+    {
+      "attack": "fill Covered second blank with the true recomputed number and rehash",
+      "target": "seat-covered-final.json",
+      "rehashedChecksum": "2bb2c801",
+      "rejected": true,
+      "error": "Covered second ruler is physically hidden: the blank reading must stay empty and pending"
+    },
+    {
+      "attack": "tamper ticket executed prefix and rehash",
+      "target": "ticket-short-sealed.json",
+      "rehashedChecksum": "fb33e462",
+      "rejected": true,
+      "error": "Executed actions do not match the planned ticket sequence"
+    },
+    {
+      "attack": "forge ticket final jump and rehash",
+      "target": "ticket-short-sealed.json",
+      "rehashedChecksum": "2faaeaa5",
+      "rejected": true,
+      "error": "Ticket readings disagree with the real press history"
+    }
+  ]
+}

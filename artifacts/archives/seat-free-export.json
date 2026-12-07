@@ -1,0 +1,77 @@
+{
+  "seatId": "free",
+  "label": "Free seat",
+  "zh": "Free 定力座",
+  "localForceN": 0,
+  "fixture": "无砝码 / 自由座",
+  "weights": "S = 0 N（实际无载荷）",
+  "uStart": 2.626708984375,
+  "rulers": [
+    0.985015869140625,
+    0.7387619018554688
+  ],
+  "beats": [
+    {
+      "seatId": "free",
+      "count": 1,
+      "S": 0,
+      "uBefore": 2.626708984375,
+      "eInstant": 1.3133544921875,
+      "uAfter": 1.97003173828125,
+      "eReal": 0.985015869140625,
+      "covered": false,
+      "reading": 0.985015869140625
+    },
+    {
+      "seatId": "free",
+      "count": 2,
+      "S": 0,
+      "uBefore": 1.97003173828125,
+      "eInstant": 0.985015869140625,
+      "uAfter": 1.4775238037109375,
+      "eReal": 0.7387619018554688,
+      "covered": false,
+      "reading": 0.7387619018554688
+    }
+  ],
+  "actions": [
+    {
+      "seq": 1,
+      "kind": "seat-hold-one-beat",
+      "count": 1,
+      "seat": "free",
+      "S": 0,
+      "action": "hold one tick / 持住一拍",
+      "uBefore": 2.626708984375,
+      "eInstant": 1.3133544921875,
+      "uAfter": 1.97003173828125,
+      "eReal": 0.985015869140625,
+      "ruler": 0.985015869140625,
+      "covered": false
+    },
+    {
+      "seq": 2,
+      "kind": "seat-hold-one-beat",
+      "count": 2,
+      "seat": "free",
+      "S": 0,
+      "action": "hold one tick / 持住一拍",
+      "uBefore": 1.97003173828125,
+      "eInstant": 0.985015869140625,
+      "uAfter": 1.4775238037109375,
+      "eReal": 0.7387619018554688,
+      "ruler": 0.7387619018554688,
+      "covered": false
+    }
+  ],
+  "conclusion": {
+    "decision": "SIGNED",
+    "decisionZh": "两尺合格·签座通过",
+    "signable": true,
+    "signed": true,
+    "reasons": [
+      "两拍实尺 0.9850 / 0.7388 mm，均 ≤ 1.10 mm，准予签座。"
+    ],
+    "exceeded": []
+  }
+}

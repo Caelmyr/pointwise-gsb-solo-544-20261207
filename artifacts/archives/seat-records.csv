@@ -1,0 +1,7 @@
+seat,zh,localForceN,beat,count,uBefore,eInstant,uAfter,eReal,rulerMm,readStatus,decision,conclusion
+free,Free 定力座,0,beat1,1,2.6267089844,1.3133544922,1.9700317383,0.9850158691,0.985016,read,SIGNED 两尺合格·签座通过,两拍实尺 0.9850 / 0.7388 mm，均 ≤ 1.10 mm，准予签座。
+free,Free 定力座,0,beat2,2,1.9700317383,0.9850158691,1.4775238037,0.7387619019,0.738762,read,SIGNED 两尺合格·签座通过,两拍实尺 0.9850 / 0.7388 mm，均 ≤ 1.10 mm，准予签座。
+weight,Weight 3 N 砝码座,3,beat1,1,2.6267089844,1.8133544922,2.2200317383,1.6100158691,1.610016,read,REJECTED_OVER_SHORT_RULER 短尺超限·拒签（实 e > 1.10 mm）,实尺 1.6100、1.4575 mm 超过短尺上限 1.10 mm。
+weight,Weight 3 N 砝码座,3,beat2,2,2.2200317383,1.6100158691,1.9150238037,1.4575119019,1.457512,read,REJECTED_OVER_SHORT_RULER 短尺超限·拒签（实 e > 1.10 mm）,实尺 1.6100、1.4575 mm 超过短尺上限 1.10 mm。
+covered,Covered 罩盖座,0,beat1,1,2.6267089844,1.3133544922,1.9700317383,0.9850158691,0.985016,read,PENDING_COVERED 罩读缺测·待补（Covered 第二拍已做，末读留空）,Covered 第二拍已真实执行，但实尺被罩盖，末读留空待补；补读必须来自真实开盖测量，不得补数。
+covered,Covered 罩盖座,0,beat2,2,1.9700317383,0.9850158691,1.4775238037,0.7387619019,,covered-missing-pending,PENDING_COVERED 罩读缺测·待补（Covered 第二拍已做，末读留空）,Covered 第二拍已真实执行，但实尺被罩盖，末读留空待补；补读必须来自真实开盖测量，不得补数。

@@ -1,0 +1,50 @@
+[
+  {
+    "file": "tamper-seat-rename.json",
+    "input": "#seat-open",
+    "rejected": true,
+    "statusText": "座位读回被拒：Seat force does not match the fixed local fixture (seat rename rejected)",
+    "forgedReadingVisible": false,
+    "screenshot": "/workspace/artifacts/screenshots/tamper-tamper-seat-rename.png"
+  },
+  {
+    "file": "tamper-seat-name-field.json",
+    "input": "#seat-open",
+    "rejected": true,
+    "statusText": "座位读回被拒：Seat archive carries an unknown field \"seatName\": changing or renaming the seat is rejected",
+    "forgedReadingVisible": false,
+    "screenshot": "/workspace/artifacts/screenshots/tamper-tamper-seat-name-field.png"
+  },
+  {
+    "file": "tamper-seat-reading.json",
+    "input": "#seat-open",
+    "rejected": true,
+    "statusText": "座位读回被拒：Seat reading disagrees with the real force-control beat (eReal)",
+    "forgedReadingVisible": false,
+    "screenshot": "/workspace/artifacts/screenshots/tamper-tamper-seat-reading.png"
+  },
+  {
+    "file": "tamper-covered-fill.json",
+    "input": "#seat-open",
+    "rejected": true,
+    "statusText": "座位读回被拒：Covered second ruler is physically hidden: the blank reading must stay empty and pending",
+    "forgedReadingVisible": false,
+    "screenshot": "/workspace/artifacts/screenshots/tamper-tamper-covered-fill.png"
+  },
+  {
+    "file": "tamper-ticket-prefix.json",
+    "input": "#ticket-open",
+    "rejected": true,
+    "statusText": "读回被拒：Executed actions do not match the planned ticket sequence",
+    "forgedReadingVisible": false,
+    "screenshot": "/workspace/artifacts/screenshots/tamper-tamper-ticket-prefix.png"
+  },
+  {
+    "file": "tamper-ticket-jump.json",
+    "input": "#ticket-open",
+    "rejected": true,
+    "statusText": "读回被拒：Ticket readings disagree with the real press history",
+    "forgedReadingVisible": false,
+    "screenshot": "/workspace/artifacts/screenshots/tamper-tamper-ticket-jump.png"
+  }
+]

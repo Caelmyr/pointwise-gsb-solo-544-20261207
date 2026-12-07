@@ -1,0 +1,69 @@
+{
+  "marker": "creep-cushion/seat/1",
+  "kind": "force-seat",
+  "seatId": "weight",
+  "S": 3,
+  "uStart": 2.626708984375,
+  "source": {
+    "marker": "creep-cushion/ticket-case/1",
+    "material": "amber",
+    "checksum": "78c738ce",
+    "ticketId": "advance+shim"
+  },
+  "beats": [
+    {
+      "seatId": "weight",
+      "count": 1,
+      "S": 3,
+      "uBefore": 2.626708984375,
+      "eInstant": 1.8133544921875,
+      "uAfter": 2.22003173828125,
+      "eReal": 1.610015869140625,
+      "covered": false,
+      "reading": 1.610015869140625
+    },
+    {
+      "seatId": "weight",
+      "count": 2,
+      "S": 3,
+      "uBefore": 2.22003173828125,
+      "eInstant": 1.610015869140625,
+      "uAfter": 1.9150238037109375,
+      "eReal": 1.4575119018554688,
+      "covered": false,
+      "reading": 1.4575119018554688
+    }
+  ],
+  "actions": [
+    {
+      "seq": 1,
+      "kind": "seat-hold-one-beat",
+      "count": 1,
+      "seat": "weight",
+      "S": 3,
+      "action": "hold one tick / 持住一拍",
+      "uBefore": 2.626708984375,
+      "eInstant": 1.8133544921875,
+      "uAfter": 2.22003173828125,
+      "eReal": 1.610015869140625,
+      "ruler": 1.610015869140625,
+      "covered": false
+    },
+    {
+      "seq": 2,
+      "kind": "seat-hold-one-beat",
+      "count": 2,
+      "seat": "weight",
+      "S": 3,
+      "action": "hold one tick / 持住一拍",
+      "uBefore": 2.22003173828125,
+      "eInstant": 1.610015869140625,
+      "uAfter": 1.9150238037109375,
+      "eReal": 1.4575119018554688,
+      "ruler": 1.4575119018554688,
+      "covered": false
+    }
+  ],
+  "status": "complete",
+  "checksum": "5361369d"
+}

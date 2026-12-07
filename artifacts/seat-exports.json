@@ -1,0 +1,206 @@
+{
+  "marker": "creep-cushion/seat-bundle/1",
+  "generatedAt": "2026-12-06T19:02:04.110Z",
+  "rulerLimitMm": 1.1,
+  "recurrence": "u_next = S/3 + (3/4)(u - S/3); e = (S + 3u)/6",
+  "seats": [
+    {
+      "seatId": "free",
+      "label": "Free seat",
+      "zh": "Free 定力座",
+      "localForceN": 0,
+      "fixture": "无砝码 / 自由座",
+      "weights": "S = 0 N（实际无载荷）",
+      "uStart": 2.626708984375,
+      "rulers": [
+        0.985015869140625,
+        0.7387619018554688
+      ],
+      "beats": [
+        {
+          "seatId": "free",
+          "count": 1,
+          "S": 0,
+          "uBefore": 2.626708984375,
+          "eInstant": 1.3133544921875,
+          "uAfter": 1.97003173828125,
+          "eReal": 0.985015869140625,
+          "covered": false,
+          "reading": 0.985015869140625
+        },
+        {
+          "seatId": "free",
+          "count": 2,
+          "S": 0,
+          "uBefore": 1.97003173828125,
+          "eInstant": 0.985015869140625,
+          "uAfter": 1.4775238037109375,
+          "eReal": 0.7387619018554688,
+          "covered": false,
+          "reading": 0.7387619018554688
+        }
+      ],
+      "actions": [
+        {
+          "action": "hold one tick"
+        }
+      ],
+      "conclusion": {
+        "decision": "SIGNED",
+        "decisionZh": "两尺合格·签座通过",
+        "signable": true,
+        "signed": true,
+        "reasons": [
+          "两拍实尺 0.9850 / 0.7388 mm，均 ≤ 1.10 mm，准予签座。"
+        ],
+        "exceeded": []
+      }
+    },
+    {
+      "seatId": "weight",
+      "label": "Weight seat",
+      "zh": "Weight 3 N 砝码座",
+      "localForceN": 3,
+      "fixture": "3 N 实际砝码",
+      "weights": "S = 3 N（固定砝码，约 0.306 kg @ g=9.81）",
+      "uStart": 2.626708984375,
+      "rulers": [
+        1.610015869140625,
+        1.4575119018554688
+      ],
+      "beats": [
+        {
+          "seatId": "weight",
+          "count": 1,
+          "S": 3,
+          "uBefore": 2.626708984375,
+          "eInstant": 1.8133544921875,
+          "uAfter": 2.22003173828125,
+          "eReal": 1.610015869140625,
+          "covered": false,
+          "reading": 1.610015869140625
+        },
+        {
+          "seatId": "weight",
+          "count": 2,
+          "S": 3,
+          "uBefore": 2.22003173828125,
+          "eInstant": 1.610015869140625,
+          "uAfter": 1.9150238037109375,
+          "eReal": 1.4575119018554688,
+          "covered": false,
+          "reading": 1.4575119018554688
+        }
+      ],
+      "actions": [
+        {
+          "action": "hold one tick"
+        }
+      ],
+      "conclusion": {
+        "decision": "REJECTED_OVER_SHORT_RULER",
+        "decisionZh": "短尺超限·拒签（实 e > 1.10 mm）",
+        "signable": false,
+        "signed": false,
+        "reasons": [
+          "实尺 1.6100、1.4575 mm 超过短尺上限 1.10 mm。"
+        ],
+        "exceeded": [
+          {
+            "count": 1,
+            "eReal": 1.610015869140625
+          },
+          {
+            "count": 2,
+            "eReal": 1.4575119018554688
+          }
+        ]
+      }
+    },
+    {
+      "seatId": "covered",
+      "label": "Covered seat",
+      "zh": "Covered 罩盖座",
+      "localForceN": 0,
+      "fixture": "罩盖 + 0 N",
+      "weights": "S = 0 N（尺面被罩盖）",
+      "uStart": 2.626708984375,
+      "rulers": [
+        0.985015869140625,
+        null
+      ],
+      "beats": [
+        {
+          "seatId": "covered",
+          "count": 1,
+          "S": 0,
+          "uBefore": 2.626708984375,
+          "eInstant": 1.3133544921875,
+          "uAfter": 1.97003173828125,
+          "eReal": 0.985015869140625,
+          "covered": false,
+          "reading": 0.985015869140625
+        },
+        {
+          "seatId": "covered",
+          "count": 2,
+          "S": 0,
+          "uBefore": 1.97003173828125,
+          "eInstant": 0.985015869140625,
+          "uAfter": 1.4775238037109375,
+          "eReal": 0.7387619018554688,
+          "covered": true,
+          "reading": null
+        }
+      ],
+      "actions": [
+        {
+          "action": "hold one tick"
+        }
+      ],
+      "conclusion": {
+        "decision": "PENDING_COVERED",
+        "decisionZh": "罩读缺测·待补（Covered 第二拍已做，末读留空）",
+        "signable": false,
+        "signed": false,
+        "reasons": [
+          "Covered 第二拍已真实执行，但实尺被罩盖，末读留空待补；补读必须来自真实开盖测量，不得补数。"
+        ],
+        "exceeded": []
+      }
+    }
+  ],
+  "comparison": {
+    "limit": 1.1,
+    "short": {
+      "uStart": 2.626708984375,
+      "beat": {
+        "seatId": "free",
+        "count": 1,
+        "S": 0,
+        "uBefore": 2.626708984375,
+        "eInstant": 1.3133544921875,
+        "uAfter": 1.97003173828125,
+        "eReal": 0.985015869140625,
+        "covered": false,
+        "reading": 0.985015869140625
+      },
+      "passes": true
+    },
+    "lowPeakLong": {
+      "uStart": 2.9814300537109375,
+      "beat": {
+        "seatId": "free",
+        "count": 1,
+        "S": 0,
+        "uBefore": 2.9814300537109375,
+        "eInstant": 1.4907150268554688,
+        "uAfter": 2.236072540283203,
+        "eReal": 1.1180362701416016,
+        "covered": false,
+        "reading": 1.1180362701416016
+      },
+      "passes": false
+    }
+  }
+}
